@@ -1,0 +1,33 @@
+Lucas Soares Tavares, 20 anos. Profissional em início de carreira na área de tecnologia, com foco em desenvolvimento de software e aprendizado contínuo.
+---
+Dados Pessoais:
+Email: lucastavares004@gmail.com
+País: Brasil
+Celular: (31) 98236-2552
+Endereço: Belo Horizonte, Minas Gerais - Nova Gameleira (30510310), Brasil
+LinkedIn: linkedin.com/in/tavaresslc
+GitHub: github.com/tavaresslc
+---
+Objetivo profissional: atuar na área de tecnologia, aplicando conhecimento e criando soluções inovadoras e de impacto. Busca empresa que valorize desempenho, aprendizado contínuo e crescimento técnico e profissional.
+---
+Tecnologias:
+Linguagens: Java, PHP, JavaScript, TypeScript, Swift
+Frameworks: Laravel, Angular, React
+Bancos de Dados: MySQL, PostgreSQL
+Ferramentas: Git, Figma, Postman
+Metodologias: Agile/Scrum
+---
+Formação:
+Cursando Ciência da Computação na PUC Minas - Coração Eucarístico (turno manhã).
+---
+Curso complementar:
+Hackatruck - Instituto de Pesquisas Eldorado (Junho de 2023) - Desenvolvedor iOS com Swift. Curso concluído.
+---
+Experiência profissional:
+Prodemge - Estágio em Desenvolvimento de Sistemas (Junho/2024 - atual) | Belo Horizonte - MG.
+---
+Responsabilidades e resultados:
+Desenvolvimento e manutenção de aplicações web em Laravel e Angular, aumentando estabilidade e reduzindo falhas.
+Criação e otimização de queries SQL (MySQL), aumentando eficiência de geração de relatórios em mais de 500%.
+Implementação de funcionalidades como mesclagem de dados com logs e mensageria, melhorando usabilidade e experiência do usuário.
+Participação ativa em metodologias ágeis (Scrum), contribuindo para produtividade e redução de retrabalho.

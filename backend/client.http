@@ -1,0 +1,17 @@
+# VARIABLES
+@baseUrl = http://localhost:3333
+
+# HEALTH CHECK
+# @name healthCheck
+GET {{baseUrl}}/health
+
+###
+
+# GOOGLE AUTH
+# @name googleAuth
+POST {{baseUrl}}/auth/google
+Content-Type: application/json
+
+{
+  "accessToken": ""
+}
